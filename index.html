@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BIM Modeller | Architectural, Structural & MEP BIM Portfolio</title>
+    <meta
+      name="description"
+      content="Professional BIM Modeller portfolio showcasing Architectural, Structural, and MEP BIM modelling, Navisworks coordination, Quantity Takeoff, and custom parametric Revit families."
+    />
+    <meta name="theme-color" content="#0d1014" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BIM Modeller | Architectural, Structural & MEP Portfolio" />
+    <meta
+      property="og:description"
+      content="Transforming architectural concepts into coordinated digital building models."
+    />
+    <meta
+      property="og:url"
+      content="https://ananth-bim.github.io/bim-portfolio/"
+    />
+    <link
+      rel="canonical"
+      href="https://ananth-bim.github.io/bim-portfolio/"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      (function (location) {
+        if (location.search.startsWith('?p=')) {
+          const decoded = decodeURIComponent(location.search.slice(3));
+          window.history.replaceState(null, '', decoded + location.hash);
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

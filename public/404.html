@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting — BIM Portfolio</title>
+    <script>
+      (function () {
+        var repoBase = '/bim-portfolio/';
+        var target = window.location.pathname + window.location.search + window.location.hash;
+        window.location.replace(repoBase + '?p=' + encodeURIComponent(target));
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to portfolio...</p>
+  </body>
+</html>

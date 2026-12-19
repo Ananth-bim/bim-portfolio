@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ananth-bim.github.io/bim-portfolio/sitemap.xml
